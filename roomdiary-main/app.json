@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Room Diary",
+    "slug": "roomdiary",
+    "version": "1.0.0",
+    "owner": "odoomak",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.odoomak.roomdiary",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "config": {
+        "googleSignIn": {
+          "apiKey": "AIzaSyBI-9RMzB1XzOl1FuSBxkTMUlDdMJH7w_E"
+        }
+      }
+    },
+    "plugins": [
+      "@react-native-firebase/app",
+      "@react-native-firebase/auth",
+      "@react-native-google-signin/google-signin"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ebcf698a-ae44-4980-b34b-660ab964cd78"
+      }
+    }
+  }
+}
